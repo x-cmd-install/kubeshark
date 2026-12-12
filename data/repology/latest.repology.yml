@@ -115,9 +115,21 @@
 - repo: nix_stable_26_05
   srcname: kubeshark
   visiblename: kubeshark
-  version: 53.2.3
+  version: 53.4.0
   origversion: null
   status: outdated
+  summary: API Traffic Viewer for Kubernetes
+  maintainers:
+    - github@une-pause-cafe.fr
+    - prinn.dev@pm.me
+  licenses:
+    - Apache-2.0
+- repo: nix_stable_26_11
+  srcname: kubeshark
+  visiblename: kubeshark
+  version: 53.6.0
+  origversion: null
+  status: newest
   summary: API Traffic Viewer for Kubernetes
   maintainers:
     - github@une-pause-cafe.fr
