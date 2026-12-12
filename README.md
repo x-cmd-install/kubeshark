@@ -38,22 +38,22 @@ Total: **13,281** lines of code across **116** files in the top 5 languages.
 
 ## Popularity
 
-- **Stars**: 12,173 · **Forks**: 565 · **Open issues**: 393 · **Contributors**: 49
+- **Stars**: 12,178 · **Forks**: 563 · **Open issues**: 393 · **Contributors**: 49
 
 ## Totals (cumulative)
 
-- **Releases**: 469 · **Merged PRs**: 1354 · **Open PRs**: 16 · **Closed issues**: 250 · **Open issues**: 143 · **Commits**: 2254
+- **Releases**: 469 · **Merged PRs**: 1354 · **Open PRs**: 13 · **Closed issues**: 250 · **Open issues**: 143 · **Commits**: 2254
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-11 | 0 | 0 | 9 | 0 | 5 | 0 |
-| last60d | 2026-10-12 | 1 | 3 | 13 | 0 | 5 | 3 |
-| 90d | 2026-09-12 | 2 | 5 | 16 | 1 | 6 | 9 |
-| last180d | 2026-06-14 | 3 | 18 | 16 | 5 | 7 | 20 |
-| 360d | 2025-12-16 | 12 | 94 | 16 | 17 | 22 | 97 |
-| last720d | 2024-12-21 | 28 | 177 | 16 | 48 | 29 | 213 |
+| 30d | 2026-11-12 | 0 | 0 | 6 | 0 | 5 | 0 |
+| last60d | 2026-10-13 | 1 | 3 | 10 | 0 | 5 | 3 |
+| 90d | 2026-09-13 | 2 | 5 | 13 | 1 | 6 | 9 |
+| last180d | 2026-06-15 | 3 | 17 | 13 | 5 | 7 | 20 |
+| 360d | 2025-12-17 | 11 | 94 | 13 | 17 | 22 | 97 |
+| last720d | 2024-12-22 | 28 | 177 | 13 | 47 | 29 | 213 |
 
 ## Release assets
 
@@ -86,6 +86,15 @@ Total: **13,281** lines of code across **116** files in the top 5 languages.
 | [validation-evidence-v53.6.0.zip](https://github.com/kubeshark/kubeshark/releases/download/v53.6.0/validation-evidence-v53.6.0.zip) | 512.4 KiB | `other` |
 | [version.txt](https://github.com/kubeshark/kubeshark/releases/download/v53.6.0/version.txt) | 8 B | `other` |
 
+## Distribution status
+
+Reported by **14** distros on [repology.org](https://repology.org/project/kubeshark). **5** are ✅ on the latest upstream release, **7** are ⚠️ on an older version.
+
+| Distro | Version | Status |
+|--------|---------|--------|
+| Homebrew | `53.6.0` | ✅ latest |
+| Nix unstable | `53.6.0` | ✅ latest |
+
 ## Improve this data
 
 Install metadata for kubeshark lives in the [x-cmd/install](https://github.com/x-cmd/install) index — a curated YAML package list that x-cmd consumes at install time. If `kubeshark` is missing, out of date, or installs incorrectly, please open an issue or PR there:
@@ -95,4 +104,4 @@ Install metadata for kubeshark lives in the [x-cmd/install](https://github.com/x
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261211.yml` · 2026-12-11T16:40:20Z._
+_Snapshot: `data/card/261212.yml` · 2026-12-12T15:14:51Z._
