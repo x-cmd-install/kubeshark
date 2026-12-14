@@ -38,22 +38,22 @@ Total: **13,281** lines of code across **116** files in the top 5 languages.
 
 ## Popularity
 
-- **Stars**: 12,179 · **Forks**: 564 · **Open issues**: 393 · **Contributors**: 49
+- **Stars**: 12,179 · **Forks**: 564 · **Open issues**: 392 · **Contributors**: 49
 
 ## Totals (cumulative)
 
-- **Releases**: 469 · **Merged PRs**: 1354 · **Open PRs**: 16 · **Closed issues**: 250 · **Open issues**: 143 · **Commits**: 2254
+- **Releases**: 469 · **Merged PRs**: 1354 · **Open PRs**: 16 · **Closed issues**: 250 · **Open issues**: 142 · **Commits**: 2254
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-13 | 0 | 0 | 9 | 0 | 5 | 0 |
-| last60d | 2026-10-14 | 1 | 1 | 13 | 0 | 5 | 1 |
-| 90d | 2026-09-14 | 2 | 5 | 16 | 1 | 6 | 9 |
-| last180d | 2026-06-16 | 3 | 16 | 16 | 5 | 6 | 20 |
-| 360d | 2025-12-18 | 11 | 94 | 16 | 17 | 22 | 97 |
-| last720d | 2024-12-23 | 28 | 176 | 16 | 47 | 29 | 213 |
+| 30d | 2026-11-14 | 0 | 0 | 9 | 0 | 4 | 0 |
+| last60d | 2026-10-15 | 1 | 0 | 13 | 0 | 4 | 1 |
+| 90d | 2026-09-15 | 2 | 5 | 16 | 0 | 5 | 9 |
+| last180d | 2026-06-17 | 3 | 16 | 16 | 5 | 5 | 20 |
+| 360d | 2025-12-19 | 11 | 94 | 16 | 17 | 21 | 97 |
+| last720d | 2024-12-24 | 28 | 175 | 16 | 47 | 28 | 211 |
 
 ## Release assets
 
@@ -95,4 +95,4 @@ Install metadata for kubeshark lives in the [x-cmd/install](https://github.com/x
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261213.yml` · 2026-12-13T14:34:32Z._
+_Snapshot: `data/card/261214.yml` · 2026-12-14T15:06:32Z._
