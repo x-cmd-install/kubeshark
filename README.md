@@ -33,27 +33,27 @@ Total: **13,281** lines of code across **116** files in the top 5 languages.
 ## Release
 
 - **Latest**: `v53.6.0` (2026-10-21)
-- **Last commit**: 2026-10-21
+- **Last commit**: 2026-12-15
 - **Assets in release**: 26
 
 ## Popularity
 
-- **Stars**: 12,179 · **Forks**: 564 · **Open issues**: 392 · **Contributors**: 49
+- **Stars**: 12,181 · **Forks**: 564 · **Open issues**: 392 · **Contributors**: 50
 
 ## Totals (cumulative)
 
-- **Releases**: 469 · **Merged PRs**: 1354 · **Open PRs**: 16 · **Closed issues**: 250 · **Open issues**: 142 · **Commits**: 2254
+- **Releases**: 469 · **Merged PRs**: 1355 · **Open PRs**: 15 · **Closed issues**: 250 · **Open issues**: 142 · **Commits**: 2255
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-14 | 0 | 0 | 9 | 0 | 4 | 0 |
-| last60d | 2026-10-15 | 1 | 0 | 13 | 0 | 4 | 1 |
-| 90d | 2026-09-15 | 2 | 5 | 16 | 0 | 5 | 9 |
-| last180d | 2026-06-17 | 3 | 16 | 16 | 5 | 5 | 20 |
-| 360d | 2025-12-19 | 11 | 94 | 16 | 17 | 21 | 97 |
-| last720d | 2024-12-24 | 28 | 175 | 16 | 47 | 28 | 211 |
+| 30d | 2026-11-15 | 0 | 0 | 9 | 0 | 4 | 1 |
+| last60d | 2026-10-16 | 1 | 0 | 13 | 0 | 4 | 2 |
+| 90d | 2026-09-16 | 2 | 6 | 15 | 0 | 5 | 10 |
+| last180d | 2026-06-18 | 3 | 17 | 15 | 5 | 5 | 21 |
+| 360d | 2025-12-20 | 11 | 95 | 15 | 16 | 21 | 98 |
+| last720d | 2024-12-25 | 28 | 174 | 15 | 47 | 28 | 211 |
 
 ## Release assets
 
@@ -95,4 +95,4 @@ Install metadata for kubeshark lives in the [x-cmd/install](https://github.com/x
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261214.yml` · 2026-12-14T15:06:32Z._
+_Snapshot: `data/card/261215.yml` · 2026-12-15T20:32:07Z._
