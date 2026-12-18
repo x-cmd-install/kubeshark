@@ -14,12 +14,12 @@ x install kubeshark
 
 ## Code insight
 
-Total: **13,281** lines of code across **116** files in the top 5 languages.
+Total: **13,548** lines of code across **121** files in the top 5 languages.
 
 | Language | Code | Comments | Blanks | Files |
 |----------|-----:|---------:|-------:|------:|
-| Go | 7,904 | 514 | 1,413 | 64 |
-| Yaml | 4,641 | 120 | 152 | 49 |
+| Go | 8,048 | 515 | 1,445 | 66 |
+| Yaml | 4,764 | 120 | 158 | 52 |
 | Makefile | 341 | 8 | 54 | 1 |
 | Json | 178 | 0 | 0 | 1 |
 | Pan | 121 | 0 | 15 | 1 |
@@ -33,27 +33,27 @@ Total: **13,281** lines of code across **116** files in the top 5 languages.
 ## Release
 
 - **Latest**: `v53.6.0` (2026-10-21)
-- **Last commit**: 2026-12-15
+- **Last commit**: 2026-12-18
 - **Assets in release**: 26
 
 ## Popularity
 
-- **Stars**: 12,182 · **Forks**: 564 · **Open issues**: 392 · **Contributors**: 50
+- **Stars**: 12,181 · **Forks**: 564 · **Open issues**: 393 · **Contributors**: 52
 
 ## Totals (cumulative)
 
-- **Releases**: 469 · **Merged PRs**: 1355 · **Open PRs**: 15 · **Closed issues**: 250 · **Open issues**: 142 · **Commits**: 2255
+- **Releases**: 469 · **Merged PRs**: 1360 · **Open PRs**: 10 · **Closed issues**: 251 · **Open issues**: 142 · **Commits**: 2260
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-16 | 0 | 0 | 9 | 0 | 4 | 1 |
-| last60d | 2026-10-17 | 1 | 0 | 13 | 0 | 4 | 2 |
-| 90d | 2026-09-17 | 2 | 6 | 15 | 0 | 5 | 10 |
-| last180d | 2026-06-19 | 3 | 17 | 15 | 5 | 5 | 21 |
-| 360d | 2025-12-21 | 11 | 95 | 15 | 16 | 21 | 98 |
-| last720d | 2024-12-26 | 28 | 174 | 15 | 47 | 28 | 209 |
+| 30d | 2026-11-18 | 0 | 0 | 9 | 0 | 5 | 6 |
+| last60d | 2026-10-19 | 1 | 3 | 10 | 0 | 5 | 7 |
+| 90d | 2026-09-19 | 2 | 11 | 10 | 0 | 6 | 15 |
+| last180d | 2026-06-21 | 3 | 22 | 10 | 5 | 6 | 26 |
+| 360d | 2025-12-23 | 11 | 100 | 10 | 16 | 22 | 103 |
+| last720d | 2024-12-28 | 28 | 179 | 10 | 47 | 29 | 212 |
 
 ## Release assets
 
@@ -95,4 +95,4 @@ Install metadata for kubeshark lives in the [x-cmd/install](https://github.com/x
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261216.yml` · 2026-12-16T14:52:10Z._
+_Snapshot: `data/card/261218.yml` · 2026-12-18T05:48:10Z._
