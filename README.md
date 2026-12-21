@@ -14,11 +14,11 @@ x install kubeshark
 
 ## Code insight
 
-Total: **13,590** lines of code across **122** files in the top 5 languages.
+Total: **13,698** lines of code across **122** files in the top 5 languages.
 
 | Language | Code | Comments | Blanks | Files |
 |----------|-----:|---------:|-------:|------:|
-| Go | 8,090 | 520 | 1,451 | 67 |
+| Go | 8,198 | 519 | 1,454 | 67 |
 | Yaml | 4,764 | 120 | 158 | 52 |
 | Makefile | 341 | 8 | 54 | 1 |
 | Json | 178 | 0 | 0 | 1 |
@@ -33,7 +33,7 @@ Total: **13,590** lines of code across **122** files in the top 5 languages.
 ## Release
 
 - **Latest**: `v53.6.0` (2026-10-21)
-- **Last commit**: 2026-12-19
+- **Last commit**: 2026-12-20
 - **Assets in release**: 26
 
 ## Popularity
@@ -42,18 +42,18 @@ Total: **13,590** lines of code across **122** files in the top 5 languages.
 
 ## Totals (cumulative)
 
-- **Releases**: 469 · **Merged PRs**: 1361 · **Open PRs**: 9 · **Closed issues**: 251 · **Open issues**: 142 · **Commits**: 2261
+- **Releases**: 469 · **Merged PRs**: 1362 · **Open PRs**: 8 · **Closed issues**: 252 · **Open issues**: 141 · **Commits**: 2262
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-20 | 0 | 1 | 8 | 0 | 5 | 7 |
-| last60d | 2026-10-21 | 1 | 4 | 9 | 0 | 5 | 7 |
-| 90d | 2026-09-21 | 2 | 12 | 9 | 0 | 6 | 15 |
-| last180d | 2026-06-23 | 3 | 23 | 9 | 5 | 6 | 27 |
-| 360d | 2025-12-25 | 11 | 101 | 9 | 16 | 22 | 103 |
-| last720d | 2024-12-30 | 28 | 179 | 9 | 47 | 29 | 213 |
+| 30d | 2026-11-21 | 0 | 1 | 7 | 1 | 4 | 8 |
+| last60d | 2026-10-22 | 0 | 5 | 8 | 1 | 4 | 8 |
+| 90d | 2026-09-22 | 2 | 13 | 8 | 1 | 5 | 16 |
+| last180d | 2026-06-24 | 3 | 24 | 8 | 6 | 5 | 28 |
+| 360d | 2025-12-26 | 11 | 102 | 8 | 17 | 21 | 104 |
+| last720d | 2024-12-31 | 28 | 180 | 8 | 48 | 28 | 214 |
 
 ## Release assets
 
@@ -104,4 +104,4 @@ Install metadata for kubeshark lives in the [x-cmd/install](https://github.com/x
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261220.yml` · 2026-12-20T05:29:47Z._
+_Snapshot: `data/card/261221.yml` · 2026-12-21T06:04:19Z._
