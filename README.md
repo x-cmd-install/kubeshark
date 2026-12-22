@@ -14,11 +14,11 @@ x install kubeshark
 
 ## Code insight
 
-Total: **13,698** lines of code across **122** files in the top 5 languages.
+Total: **14,257** lines of code across **126** files in the top 5 languages.
 
 | Language | Code | Comments | Blanks | Files |
 |----------|-----:|---------:|-------:|------:|
-| Go | 8,198 | 519 | 1,454 | 67 |
+| Go | 8,757 | 492 | 1,523 | 71 |
 | Yaml | 4,764 | 120 | 158 | 52 |
 | Makefile | 341 | 8 | 54 | 1 |
 | Json | 178 | 0 | 0 | 1 |
@@ -33,27 +33,27 @@ Total: **13,698** lines of code across **122** files in the top 5 languages.
 ## Release
 
 - **Latest**: `v53.6.0` (2026-10-21)
-- **Last commit**: 2026-12-20
+- **Last commit**: 2026-12-21
 - **Assets in release**: 26
 
 ## Popularity
 
-- **Stars**: 12,177 · **Forks**: 563 · **Open issues**: 393 · **Contributors**: 53
+- **Stars**: 12,178 · **Forks**: 563 · **Open issues**: 393 · **Contributors**: 54
 
 ## Totals (cumulative)
 
-- **Releases**: 469 · **Merged PRs**: 1362 · **Open PRs**: 8 · **Closed issues**: 252 · **Open issues**: 141 · **Commits**: 2262
+- **Releases**: 469 · **Merged PRs**: 1365 · **Open PRs**: 6 · **Closed issues**: 254 · **Open issues**: 139 · **Commits**: 2265
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-21 | 0 | 1 | 7 | 1 | 4 | 8 |
-| last60d | 2026-10-22 | 0 | 5 | 8 | 1 | 4 | 8 |
-| 90d | 2026-09-22 | 2 | 13 | 8 | 1 | 5 | 16 |
-| last180d | 2026-06-24 | 3 | 24 | 8 | 6 | 5 | 28 |
-| 360d | 2025-12-26 | 11 | 102 | 8 | 17 | 21 | 104 |
-| last720d | 2024-12-31 | 28 | 180 | 8 | 48 | 28 | 214 |
+| 30d | 2026-11-22 | 0 | 3 | 6 | 3 | 2 | 11 |
+| last60d | 2026-10-23 | 0 | 8 | 6 | 3 | 2 | 11 |
+| 90d | 2026-09-23 | 2 | 15 | 6 | 3 | 3 | 19 |
+| last180d | 2026-06-25 | 3 | 27 | 6 | 8 | 3 | 31 |
+| 360d | 2025-12-27 | 11 | 104 | 6 | 19 | 19 | 107 |
+| last720d | 2025-01-01 | 28 | 183 | 6 | 50 | 26 | 217 |
 
 ## Release assets
 
@@ -104,4 +104,4 @@ Install metadata for kubeshark lives in the [x-cmd/install](https://github.com/x
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261221.yml` · 2026-12-21T06:04:19Z._
+_Snapshot: `data/card/261222.yml` · 2026-12-22T07:16:25Z._
