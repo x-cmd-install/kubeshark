@@ -14,11 +14,11 @@ x install kubeshark
 
 ## 代码洞察
 
-合计: **14,257** 行代码（覆盖前 5 种语言、共 **126** 个文件）。
+合计: **14,408** 行代码（覆盖前 5 种语言、共 **124** 个文件）。
 
 | 语言 | 代码 | 注释 | 空行 | 文件数 |
 |------|-----:|-----:|-----:|------:|
-| Go | 8,757 | 492 | 1,523 | 71 |
+| Go | 8,908 | 453 | 1,519 | 69 |
 | Yaml | 4,764 | 120 | 158 | 52 |
 | Makefile | 341 | 8 | 54 | 1 |
 | Json | 178 | 0 | 0 | 1 |
@@ -33,27 +33,27 @@ x install kubeshark
 ## 发布
 
 - **最新版本**: `v53.6.0` (2026-10-21)
-- **最近提交**: 2026-12-21
+- **最近提交**: 2026-12-23
 - **Release 含资产**: 26 个
 
 ## 流行度
 
-- **Star**: 12,180 · **Fork**: 563 · **开放 issue**: 393 · **贡献者**: 54
+- **Star**: 12,180 · **Fork**: 562 · **开放 issue**: 393 · **贡献者**: 54
 
 ## 累计统计
 
-- **发布数**: 469 · **已合并 PR**: 1365 · **开放 PR**: 6 · **已关闭 issue**: 254 · **开放 issue**: 139 · **提交数**: 2265
+- **发布数**: 469 · **已合并 PR**: 1366 · **开放 PR**: 5 · **已关闭 issue**: 254 · **开放 issue**: 139 · **提交数**: 2266
 
 ## 最近活动
 
 | 时间窗口 | 起始 | 发布 | 已合并 PR | 开放 PR | 已关闭 issue | 开放 issue | 提交 |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-23 | 0 | 3 | 6 | 3 | 1 | 11 |
-| last60d | 2026-10-24 | 0 | 8 | 6 | 3 | 2 | 11 |
-| 90d | 2026-09-24 | 2 | 15 | 6 | 3 | 3 | 19 |
-| last180d | 2026-06-26 | 3 | 27 | 6 | 8 | 3 | 31 |
-| 360d | 2025-12-28 | 11 | 104 | 6 | 19 | 19 | 107 |
-| last720d | 2025-01-02 | 28 | 183 | 6 | 50 | 26 | 217 |
+| 30d | 2026-11-24 | 0 | 2 | 5 | 1 | 1 | 12 |
+| last60d | 2026-10-25 | 0 | 9 | 5 | 3 | 2 | 12 |
+| 90d | 2026-09-25 | 2 | 16 | 5 | 3 | 3 | 20 |
+| last180d | 2026-06-27 | 3 | 28 | 5 | 8 | 3 | 32 |
+| 360d | 2025-12-29 | 11 | 105 | 5 | 19 | 19 | 108 |
+| last720d | 2025-01-03 | 28 | 184 | 5 | 50 | 26 | 218 |
 
 ## Release 资产
 
@@ -86,6 +86,15 @@ x install kubeshark
 | [validation-evidence-v53.6.0.zip](https://github.com/kubeshark/kubeshark/releases/download/v53.6.0/validation-evidence-v53.6.0.zip) | 512.4 KiB | `other` |
 | [version.txt](https://github.com/kubeshark/kubeshark/releases/download/v53.6.0/version.txt) | 8 B | `other` |
 
+## 发行版状态
+
+在 [repology.org](https://repology.org/project/kubeshark) 上共有 **17** 个发行版报告此项目。**5** 个 ✅ 已是最新上游版本，**9** 个 ⚠️ 使用旧版本。
+
+| 发行版 | 版本 | 状态 |
+|--------|------|------|
+| Homebrew | `53.6.0` | ✅ latest |
+| Nix unstable | `53.6.0` | ✅ latest |
+
 ## 改进这些数据
 
 kubeshark 的安装元数据由 [x-cmd/install](https://github.com/x-cmd/install) 索引维护——这是一份由 x-cmd 在安装时读取的精选 YAML 包列表。如果 `kubeshark` 缺失、过期，或安装行为有问题，欢迎在该 repo 提 issue 或 PR：
@@ -95,4 +104,4 @@ kubeshark 的安装元数据由 [x-cmd/install](https://github.com/x-cmd/install
 
 本页面的数据（card / loc / scorecard / release）由 [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) 自动采集，每日重新生成。**安装行为**（版本选择、平台差异、依赖处理）的改进应提交到上游索引。
 
-_数据快照: `data/card/261223.yml` · 2026-12-23T06:33:41Z._
+_数据快照: `data/card/261224.yml` · 2026-12-24T06:46:22Z._
