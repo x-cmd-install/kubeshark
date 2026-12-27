@@ -38,7 +38,7 @@ Total: **14,408** lines of code across **124** files in the top 5 languages.
 
 ## Popularity
 
-- **Stars**: 12,183 · **Forks**: 561 · **Open issues**: 393 · **Contributors**: 54
+- **Stars**: 12,184 · **Forks**: 561 · **Open issues**: 393 · **Contributors**: 54
 
 ## Totals (cumulative)
 
@@ -48,12 +48,12 @@ Total: **14,408** lines of code across **124** files in the top 5 languages.
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-26 | 0 | 2 | 6 | 1 | 1 | 12 |
-| last60d | 2026-10-27 | 0 | 9 | 6 | 3 | 2 | 12 |
-| 90d | 2026-09-27 | 2 | 15 | 6 | 3 | 3 | 20 |
-| last180d | 2026-06-29 | 3 | 28 | 6 | 8 | 3 | 32 |
-| 360d | 2025-12-31 | 11 | 104 | 6 | 19 | 19 | 108 |
-| last720d | 2025-01-05 | 26 | 184 | 6 | 50 | 26 | 214 |
+| 30d | 2026-11-27 | 0 | 2 | 6 | 1 | 1 | 12 |
+| last60d | 2026-10-28 | 0 | 9 | 6 | 3 | 2 | 12 |
+| 90d | 2026-09-28 | 2 | 15 | 6 | 3 | 3 | 20 |
+| last180d | 2026-06-30 | 3 | 28 | 6 | 8 | 3 | 32 |
+| 360d | 2026-01-01 | 11 | 104 | 6 | 19 | 19 | 108 |
+| last720d | 2025-01-06 | 26 | 182 | 6 | 50 | 26 | 214 |
 
 ## Release assets
 
@@ -95,4 +95,4 @@ Install metadata for kubeshark lives in the [x-cmd/install](https://github.com/x
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261226.yml` · 2026-12-26T06:26:42Z._
+_Snapshot: `data/card/261227.yml` · 2026-12-27T06:18:55Z._
