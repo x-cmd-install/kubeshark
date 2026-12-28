@@ -32,59 +32,55 @@ x install kubeshark
 
 ## 发布
 
-- **最新版本**: `v53.6.0` (2026-10-21)
-- **最近提交**: 2026-12-23
-- **Release 含资产**: 26 个
+- **最新版本**: `v53.7.0` (2026-12-27)
+- **最近提交**: 2026-12-27
+- **Release 含资产**: 22 个
 
 ## 流行度
 
-- **Star**: 12,184 · **Fork**: 561 · **开放 issue**: 393 · **贡献者**: 54
+- **Star**: 12,187 · **Fork**: 561 · **开放 issue**: 393 · **贡献者**: 54
 
 ## 累计统计
 
-- **发布数**: 469 · **已合并 PR**: 1366 · **开放 PR**: 6 · **已关闭 issue**: 254 · **开放 issue**: 139 · **提交数**: 2266
+- **发布数**: 470 · **已合并 PR**: 1367 · **开放 PR**: 5 · **已关闭 issue**: 254 · **开放 issue**: 139 · **提交数**: 2267
 
 ## 最近活动
 
 | 时间窗口 | 起始 | 发布 | 已合并 PR | 开放 PR | 已关闭 issue | 开放 issue | 提交 |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-27 | 0 | 2 | 6 | 1 | 1 | 12 |
-| last60d | 2026-10-28 | 0 | 9 | 6 | 3 | 2 | 12 |
-| 90d | 2026-09-28 | 2 | 15 | 6 | 3 | 3 | 20 |
-| last180d | 2026-06-30 | 3 | 28 | 6 | 8 | 3 | 32 |
-| 360d | 2026-01-01 | 11 | 104 | 6 | 19 | 19 | 108 |
-| last720d | 2025-01-06 | 26 | 182 | 6 | 50 | 26 | 214 |
+| 30d | 2026-11-28 | 1 | 3 | 5 | 1 | 1 | 13 |
+| last60d | 2026-10-29 | 1 | 10 | 5 | 3 | 2 | 13 |
+| 90d | 2026-09-29 | 3 | 16 | 5 | 3 | 3 | 19 |
+| last180d | 2026-07-01 | 4 | 29 | 5 | 8 | 3 | 33 |
+| 360d | 2026-01-02 | 12 | 105 | 5 | 19 | 19 | 108 |
+| last720d | 2025-01-07 | 27 | 183 | 5 | 49 | 26 | 215 |
 
 ## Release 资产
 
 | 资产 | 大小 | 目标平台 |
 |------|-----:|----------|
-| [kubeshark-mcp_darwin_amd64.mcpb](https://github.com/kubeshark/kubeshark/releases/download/v53.6.0/kubeshark-mcp_darwin_amd64.mcpb) | 60.7 MiB | `native/darwin/x64` |
-| [kubeshark-mcp_darwin_amd64.mcpb.sha256](https://github.com/kubeshark/kubeshark/releases/download/v53.6.0/kubeshark-mcp_darwin_amd64.mcpb.sha256) | 98 B | `native/darwin/x64` |
-| [kubeshark-mcp_darwin_arm64.mcpb](https://github.com/kubeshark/kubeshark/releases/download/v53.6.0/kubeshark-mcp_darwin_arm64.mcpb) | 57.5 MiB | `native/darwin/arm64` |
-| [kubeshark-mcp_darwin_arm64.mcpb.sha256](https://github.com/kubeshark/kubeshark/releases/download/v53.6.0/kubeshark-mcp_darwin_arm64.mcpb.sha256) | 98 B | `native/darwin/arm64` |
-| [kubeshark-mcp_linux_amd64.mcpb](https://github.com/kubeshark/kubeshark/releases/download/v53.6.0/kubeshark-mcp_linux_amd64.mcpb) | 59.3 MiB | `native/linux/x64` |
-| [kubeshark-mcp_linux_amd64.mcpb.sha256](https://github.com/kubeshark/kubeshark/releases/download/v53.6.0/kubeshark-mcp_linux_amd64.mcpb.sha256) | 97 B | `native/linux/x64` |
-| [kubeshark-mcp_linux_arm64.mcpb](https://github.com/kubeshark/kubeshark/releases/download/v53.6.0/kubeshark-mcp_linux_arm64.mcpb) | 55.8 MiB | `native/linux/arm64` |
-| [kubeshark-mcp_linux_arm64.mcpb.sha256](https://github.com/kubeshark/kubeshark/releases/download/v53.6.0/kubeshark-mcp_linux_arm64.mcpb.sha256) | 97 B | `native/linux/arm64` |
-| [kubeshark-mcp_windows_amd64.mcpb](https://github.com/kubeshark/kubeshark/releases/download/v53.6.0/kubeshark-mcp_windows_amd64.mcpb) | 60.7 MiB | `native/win/x64` |
-| [kubeshark-mcp_windows_amd64.mcpb.sha256](https://github.com/kubeshark/kubeshark/releases/download/v53.6.0/kubeshark-mcp_windows_amd64.mcpb.sha256) | 99 B | `native/win/x64` |
-| [kubeshark.exe](https://github.com/kubeshark/kubeshark/releases/download/v53.6.0/kubeshark.exe) | 60.7 MiB | `other` |
-| [kubeshark.exe.sha256](https://github.com/kubeshark/kubeshark/releases/download/v53.6.0/kubeshark.exe.sha256) | 80 B | `other` |
-| [kubeshark_darwin_amd64](https://github.com/kubeshark/kubeshark/releases/download/v53.6.0/kubeshark_darwin_amd64) | 60.7 MiB | `native/darwin/x64` |
-| [kubeshark_darwin_amd64.sha256](https://github.com/kubeshark/kubeshark/releases/download/v53.6.0/kubeshark_darwin_amd64.sha256) | 89 B | `native/darwin/x64` |
-| [kubeshark_darwin_arm64](https://github.com/kubeshark/kubeshark/releases/download/v53.6.0/kubeshark_darwin_arm64) | 57.5 MiB | `native/darwin/arm64` |
-| [kubeshark_darwin_arm64.sha256](https://github.com/kubeshark/kubeshark/releases/download/v53.6.0/kubeshark_darwin_arm64.sha256) | 89 B | `native/darwin/arm64` |
-| [kubeshark_linux_amd64](https://github.com/kubeshark/kubeshark/releases/download/v53.6.0/kubeshark_linux_amd64) | 59.3 MiB | `native/linux/x64` |
-| [kubeshark_linux_amd64.sha256](https://github.com/kubeshark/kubeshark/releases/download/v53.6.0/kubeshark_linux_amd64.sha256) | 88 B | `native/linux/x64` |
-| [kubeshark_linux_arm64](https://github.com/kubeshark/kubeshark/releases/download/v53.6.0/kubeshark_linux_arm64) | 55.8 MiB | `native/linux/arm64` |
-| [kubeshark_linux_arm64.sha256](https://github.com/kubeshark/kubeshark/releases/download/v53.6.0/kubeshark_linux_arm64.sha256) | 88 B | `native/linux/arm64` |
-| [README.md](https://github.com/kubeshark/kubeshark/releases/download/v53.6.0/README.md) | 993 B | `other` |
-| [release-report.html](https://github.com/kubeshark/kubeshark/releases/download/v53.6.0/release-report.html) | 6.0 KiB | `other` |
-| [release-report.json](https://github.com/kubeshark/kubeshark/releases/download/v53.6.0/release-report.json) | 50.9 KiB | `other` |
-| [release-report.md](https://github.com/kubeshark/kubeshark/releases/download/v53.6.0/release-report.md) | 3.4 KiB | `other` |
-| [validation-evidence-v53.6.0.zip](https://github.com/kubeshark/kubeshark/releases/download/v53.6.0/validation-evidence-v53.6.0.zip) | 512.4 KiB | `other` |
-| [version.txt](https://github.com/kubeshark/kubeshark/releases/download/v53.6.0/version.txt) | 8 B | `other` |
+| [kubeshark-mcp_darwin_amd64.mcpb](https://github.com/kubeshark/kubeshark/releases/download/v53.7.0/kubeshark-mcp_darwin_amd64.mcpb) | 60.7 MiB | `native/darwin/x64` |
+| [kubeshark-mcp_darwin_amd64.mcpb.sha256](https://github.com/kubeshark/kubeshark/releases/download/v53.7.0/kubeshark-mcp_darwin_amd64.mcpb.sha256) | 98 B | `native/darwin/x64` |
+| [kubeshark-mcp_darwin_arm64.mcpb](https://github.com/kubeshark/kubeshark/releases/download/v53.7.0/kubeshark-mcp_darwin_arm64.mcpb) | 57.6 MiB | `native/darwin/arm64` |
+| [kubeshark-mcp_darwin_arm64.mcpb.sha256](https://github.com/kubeshark/kubeshark/releases/download/v53.7.0/kubeshark-mcp_darwin_arm64.mcpb.sha256) | 98 B | `native/darwin/arm64` |
+| [kubeshark-mcp_linux_amd64.mcpb](https://github.com/kubeshark/kubeshark/releases/download/v53.7.0/kubeshark-mcp_linux_amd64.mcpb) | 59.4 MiB | `native/linux/x64` |
+| [kubeshark-mcp_linux_amd64.mcpb.sha256](https://github.com/kubeshark/kubeshark/releases/download/v53.7.0/kubeshark-mcp_linux_amd64.mcpb.sha256) | 97 B | `native/linux/x64` |
+| [kubeshark-mcp_linux_arm64.mcpb](https://github.com/kubeshark/kubeshark/releases/download/v53.7.0/kubeshark-mcp_linux_arm64.mcpb) | 55.9 MiB | `native/linux/arm64` |
+| [kubeshark-mcp_linux_arm64.mcpb.sha256](https://github.com/kubeshark/kubeshark/releases/download/v53.7.0/kubeshark-mcp_linux_arm64.mcpb.sha256) | 97 B | `native/linux/arm64` |
+| [kubeshark-mcp_windows_amd64.mcpb](https://github.com/kubeshark/kubeshark/releases/download/v53.7.0/kubeshark-mcp_windows_amd64.mcpb) | 60.8 MiB | `native/win/x64` |
+| [kubeshark-mcp_windows_amd64.mcpb.sha256](https://github.com/kubeshark/kubeshark/releases/download/v53.7.0/kubeshark-mcp_windows_amd64.mcpb.sha256) | 99 B | `native/win/x64` |
+| [kubeshark.exe](https://github.com/kubeshark/kubeshark/releases/download/v53.7.0/kubeshark.exe) | 60.8 MiB | `other` |
+| [kubeshark.exe.sha256](https://github.com/kubeshark/kubeshark/releases/download/v53.7.0/kubeshark.exe.sha256) | 80 B | `other` |
+| [kubeshark_darwin_amd64](https://github.com/kubeshark/kubeshark/releases/download/v53.7.0/kubeshark_darwin_amd64) | 60.7 MiB | `native/darwin/x64` |
+| [kubeshark_darwin_amd64.sha256](https://github.com/kubeshark/kubeshark/releases/download/v53.7.0/kubeshark_darwin_amd64.sha256) | 89 B | `native/darwin/x64` |
+| [kubeshark_darwin_arm64](https://github.com/kubeshark/kubeshark/releases/download/v53.7.0/kubeshark_darwin_arm64) | 57.6 MiB | `native/darwin/arm64` |
+| [kubeshark_darwin_arm64.sha256](https://github.com/kubeshark/kubeshark/releases/download/v53.7.0/kubeshark_darwin_arm64.sha256) | 89 B | `native/darwin/arm64` |
+| [kubeshark_linux_amd64](https://github.com/kubeshark/kubeshark/releases/download/v53.7.0/kubeshark_linux_amd64) | 59.4 MiB | `native/linux/x64` |
+| [kubeshark_linux_amd64.sha256](https://github.com/kubeshark/kubeshark/releases/download/v53.7.0/kubeshark_linux_amd64.sha256) | 88 B | `native/linux/x64` |
+| [kubeshark_linux_arm64](https://github.com/kubeshark/kubeshark/releases/download/v53.7.0/kubeshark_linux_arm64) | 55.9 MiB | `native/linux/arm64` |
+| [kubeshark_linux_arm64.sha256](https://github.com/kubeshark/kubeshark/releases/download/v53.7.0/kubeshark_linux_arm64.sha256) | 88 B | `native/linux/arm64` |
+| [README.md](https://github.com/kubeshark/kubeshark/releases/download/v53.7.0/README.md) | 993 B | `other` |
+| [version.txt](https://github.com/kubeshark/kubeshark/releases/download/v53.7.0/version.txt) | 8 B | `other` |
 
 ## 改进这些数据
 
@@ -95,4 +91,4 @@ kubeshark 的安装元数据由 [x-cmd/install](https://github.com/x-cmd/install
 
 本页面的数据（card / loc / scorecard / release）由 [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) 自动采集，每日重新生成。**安装行为**（版本选择、平台差异、依赖处理）的改进应提交到上游索引。
 
-_数据快照: `data/card/261227.yml` · 2026-12-27T06:18:57Z._
+_数据快照: `data/card/261228.yml` · 2026-12-28T07:12:57Z._
