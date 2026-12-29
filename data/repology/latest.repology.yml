@@ -6,7 +6,7 @@
   visiblename: kubeshark
   version: 53.6.0
   origversion: 53.6.0-alt1
-  status: newest
+  status: outdated
   summary: Network Observability for SREs & AI Agents
   maintainers:
     - esgor@altlinux.org
@@ -53,7 +53,7 @@
 - repo: homebrew
   srcname: kubeshark
   visiblename: kubeshark
-  version: 53.6.0
+  version: 53.7.0
   origversion: null
   status: newest
   summary: API Traffic Analyzer providing real-time visibility into Kubernetes network
@@ -129,7 +129,7 @@
   visiblename: kubeshark
   version: 53.6.0
   origversion: null
-  status: newest
+  status: outdated
   summary: API Traffic Viewer for Kubernetes
   maintainers:
     - github@une-pause-cafe.fr
@@ -141,7 +141,7 @@
   visiblename: kubeshark
   version: 53.6.0
   origversion: null
-  status: newest
+  status: outdated
   summary: API Traffic Viewer for Kubernetes
   maintainers:
     - github@une-pause-cafe.fr
@@ -152,7 +152,7 @@
   subrepo: main
   binname: kubeshark
   visiblename: kubeshark
-  version: 53.6.0
+  version: 53.7.0
   origversion: null
   status: newest
   licenses:
