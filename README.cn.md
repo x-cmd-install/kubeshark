@@ -38,7 +38,7 @@ x install kubeshark
 
 ## 流行度
 
-- **Star**: 12,188 · **Fork**: 561 · **开放 issue**: 393 · **贡献者**: 54
+- **Star**: 12,189 · **Fork**: 562 · **开放 issue**: 393 · **贡献者**: 54
 
 ## 累计统计
 
@@ -48,12 +48,12 @@ x install kubeshark
 
 | 时间窗口 | 起始 | 发布 | 已合并 PR | 开放 PR | 已关闭 issue | 开放 issue | 提交 |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-29 | 1 | 3 | 5 | 1 | 1 | 13 |
-| last60d | 2026-10-30 | 1 | 9 | 5 | 3 | 2 | 13 |
-| 90d | 2026-09-30 | 3 | 16 | 5 | 3 | 3 | 19 |
-| last180d | 2026-07-02 | 4 | 29 | 5 | 8 | 3 | 33 |
-| 360d | 2026-01-03 | 12 | 105 | 5 | 19 | 19 | 108 |
-| last720d | 2025-01-08 | 27 | 182 | 5 | 49 | 26 | 214 |
+| 30d | 2026-11-30 | 1 | 3 | 4 | 1 | 1 | 13 |
+| last60d | 2026-10-31 | 1 | 8 | 5 | 3 | 2 | 13 |
+| 90d | 2026-10-01 | 3 | 16 | 5 | 3 | 3 | 19 |
+| last180d | 2026-07-03 | 4 | 29 | 5 | 8 | 3 | 33 |
+| 360d | 2026-01-04 | 12 | 105 | 5 | 19 | 19 | 108 |
+| last720d | 2025-01-09 | 27 | 182 | 5 | 49 | 26 | 212 |
 
 ## Release 资产
 
@@ -89,15 +89,6 @@ x install kubeshark
 | [validation-evidence-v53.7.0.zip](https://github.com/kubeshark/kubeshark/releases/download/v53.7.0/validation-evidence-v53.7.0.zip) | 2.7 MiB | `other` |
 | [version.txt](https://github.com/kubeshark/kubeshark/releases/download/v53.7.0/version.txt) | 8 B | `other` |
 
-## 发行版状态
-
-在 [repology.org](https://repology.org/project/kubeshark) 上共有 **17** 个发行版报告此项目。**2** 个 ✅ 已是最新上游版本，**12** 个 ⚠️ 使用旧版本。
-
-| 发行版 | 版本 | 状态 |
-|--------|------|------|
-| Homebrew | `53.7.0` | ✅ latest |
-| Nix unstable | `53.6.0` | ⚠️ outdated |
-
 ## 改进这些数据
 
 kubeshark 的安装元数据由 [x-cmd/install](https://github.com/x-cmd/install) 索引维护——这是一份由 x-cmd 在安装时读取的精选 YAML 包列表。如果 `kubeshark` 缺失、过期，或安装行为有问题，欢迎在该 repo 提 issue 或 PR：
@@ -107,4 +98,4 @@ kubeshark 的安装元数据由 [x-cmd/install](https://github.com/x-cmd/install
 
 本页面的数据（card / loc / scorecard / release）由 [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) 自动采集，每日重新生成。**安装行为**（版本选择、平台差异、依赖处理）的改进应提交到上游索引。
 
-_数据快照: `data/card/261229.yml` · 2026-12-29T07:51:03Z._
+_数据快照: `data/card/261230.yml` · 2026-12-30T07:01:01Z._
