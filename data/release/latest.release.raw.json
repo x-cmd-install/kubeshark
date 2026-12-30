@@ -67,7 +67,7 @@
       "state": "uploaded",
       "size": 63683488,
       "digest": "sha256:ae06202f327f94b7bbe6ffdb524f1eed23209523eaba269396e2d7c0e03d5437",
-      "download_count": 20,
+      "download_count": 25,
       "created_at": "2026-12-27T19:51:35Z",
       "updated_at": "2026-12-27T19:51:39Z",
       "browser_download_url": "https://github.com/kubeshark/kubeshark/releases/download/v53.7.0/kubeshark-mcp_darwin_amd64.mcpb"
@@ -139,7 +139,7 @@
       "state": "uploaded",
       "size": 60370674,
       "digest": "sha256:ff7bfa7684823870d26033870594850e689ce7e2a8ecc1c5d64cd3403e55bfcd",
-      "download_count": 34,
+      "download_count": 38,
       "created_at": "2026-12-27T19:51:30Z",
       "updated_at": "2026-12-27T19:51:33Z",
       "browser_download_url": "https://github.com/kubeshark/kubeshark/releases/download/v53.7.0/kubeshark-mcp_darwin_arm64.mcpb"
@@ -211,7 +211,7 @@
       "state": "uploaded",
       "size": 62251192,
       "digest": "sha256:6c49e7043aa93259560b71227da672a6d81ef219193cec512d713db544eddae0",
-      "download_count": 23,
+      "download_count": 26,
       "created_at": "2026-12-27T19:51:25Z",
       "updated_at": "2026-12-27T19:51:28Z",
       "browser_download_url": "https://github.com/kubeshark/kubeshark/releases/download/v53.7.0/kubeshark-mcp_linux_amd64.mcpb"
@@ -247,7 +247,7 @@
       "state": "uploaded",
       "size": 97,
       "digest": "sha256:160f390b29718c7b03a1697e4444cabdce3835b28c8805ef5e225b974d4d7365",
-      "download_count": 8,
+      "download_count": 9,
       "created_at": "2026-12-27T19:51:24Z",
       "updated_at": "2026-12-27T19:51:25Z",
       "browser_download_url": "https://github.com/kubeshark/kubeshark/releases/download/v53.7.0/kubeshark-mcp_linux_amd64.mcpb.sha256"
@@ -283,7 +283,7 @@
       "state": "uploaded",
       "size": 58589368,
       "digest": "sha256:9cd151ceb08fc4a2ead89dd607fb0442d051aca600a0079f4887f267db852c1b",
-      "download_count": 18,
+      "download_count": 21,
       "created_at": "2026-12-27T19:51:04Z",
       "updated_at": "2026-12-27T19:51:24Z",
       "browser_download_url": "https://github.com/kubeshark/kubeshark/releases/download/v53.7.0/kubeshark-mcp_linux_arm64.mcpb"
@@ -355,7 +355,7 @@
       "state": "uploaded",
       "size": 63716352,
       "digest": "sha256:b13d53799054dfca4bc0ad5f98fb3f92950bc8e413fd572432361c5175670731",
-      "download_count": 22,
+      "download_count": 26,
       "created_at": "2026-12-27T19:50:55Z",
       "updated_at": "2026-12-27T19:51:03Z",
       "browser_download_url": "https://github.com/kubeshark/kubeshark/releases/download/v53.7.0/kubeshark-mcp_windows_amd64.mcpb"
@@ -427,7 +427,7 @@
       "state": "uploaded",
       "size": 63716352,
       "digest": "sha256:b13d53799054dfca4bc0ad5f98fb3f92950bc8e413fd572432361c5175670731",
-      "download_count": 76,
+      "download_count": 110,
       "created_at": "2026-12-27T19:50:50Z",
       "updated_at": "2026-12-27T19:50:54Z",
       "browser_download_url": "https://github.com/kubeshark/kubeshark/releases/download/v53.7.0/kubeshark.exe"
@@ -499,7 +499,7 @@
       "state": "uploaded",
       "size": 63683488,
       "digest": "sha256:ae06202f327f94b7bbe6ffdb524f1eed23209523eaba269396e2d7c0e03d5437",
-      "download_count": 44,
+      "download_count": 62,
       "created_at": "2026-12-27T19:50:46Z",
       "updated_at": "2026-12-27T19:50:49Z",
       "browser_download_url": "https://github.com/kubeshark/kubeshark/releases/download/v53.7.0/kubeshark_darwin_amd64"
@@ -571,7 +571,7 @@
       "state": "uploaded",
       "size": 60370674,
       "digest": "sha256:ff7bfa7684823870d26033870594850e689ce7e2a8ecc1c5d64cd3403e55bfcd",
-      "download_count": 46,
+      "download_count": 66,
       "created_at": "2026-12-27T19:50:37Z",
       "updated_at": "2026-12-27T19:50:44Z",
       "browser_download_url": "https://github.com/kubeshark/kubeshark/releases/download/v53.7.0/kubeshark_darwin_arm64"
@@ -643,7 +643,7 @@
       "state": "uploaded",
       "size": 62251192,
       "digest": "sha256:6c49e7043aa93259560b71227da672a6d81ef219193cec512d713db544eddae0",
-      "download_count": 109,
+      "download_count": 133,
       "created_at": "2026-12-27T19:50:33Z",
       "updated_at": "2026-12-27T19:50:35Z",
       "browser_download_url": "https://github.com/kubeshark/kubeshark/releases/download/v53.7.0/kubeshark_linux_amd64"
@@ -715,7 +715,7 @@
       "state": "uploaded",
       "size": 58589368,
       "digest": "sha256:9cd151ceb08fc4a2ead89dd607fb0442d051aca600a0079f4887f267db852c1b",
-      "download_count": 86,
+      "download_count": 104,
       "created_at": "2026-12-27T19:50:28Z",
       "updated_at": "2026-12-27T19:50:31Z",
       "browser_download_url": "https://github.com/kubeshark/kubeshark/releases/download/v53.7.0/kubeshark_linux_arm64"
@@ -1039,7 +1039,7 @@
       "state": "uploaded",
       "size": 2876745,
       "digest": "sha256:373a4547fc4db1b36ae169341ec11000600f2383593cd5f8fda8073b97ac21c7",
-      "download_count": 4,
+      "download_count": 5,
       "created_at": "2026-12-28T08:25:04Z",
       "updated_at": "2026-12-28T08:25:06Z",
       "browser_download_url": "https://github.com/kubeshark/kubeshark/releases/download/v53.7.0/validation-evidence-v53.7.0.zip"
@@ -1075,7 +1075,7 @@
       "state": "uploaded",
       "size": 8,
       "digest": "sha256:7a09ec37feff8c4ca7c5d8bdeb03332ec39b2307aeab2e76ce22bb15cff700e3",
-      "download_count": 10,
+      "download_count": 13,
       "created_at": "2026-12-27T19:50:27Z",
       "updated_at": "2026-12-27T19:50:27Z",
       "browser_download_url": "https://github.com/kubeshark/kubeshark/releases/download/v53.7.0/version.txt"
