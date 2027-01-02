@@ -48,12 +48,12 @@ Total: **14,408** lines of code across **124** files in the top 5 languages.
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-12-02 | 1 | 3 | 6 | 1 | 1 | 13 |
-| last60d | 2026-11-02 | 1 | 7 | 7 | 3 | 2 | 13 |
-| 90d | 2026-10-03 | 3 | 16 | 7 | 3 | 3 | 19 |
-| last180d | 2026-07-05 | 4 | 29 | 7 | 8 | 3 | 33 |
-| 360d | 2026-01-06 | 12 | 105 | 7 | 19 | 19 | 108 |
-| last720d | 2025-01-11 | 27 | 182 | 7 | 48 | 26 | 212 |
+| 30d | 2026-12-03 | 1 | 3 | 6 | 1 | 1 | 13 |
+| last60d | 2026-11-03 | 1 | 7 | 7 | 3 | 2 | 13 |
+| 90d | 2026-10-04 | 3 | 16 | 7 | 3 | 3 | 19 |
+| last180d | 2026-07-06 | 4 | 28 | 7 | 7 | 3 | 33 |
+| 360d | 2026-01-07 | 12 | 105 | 7 | 19 | 19 | 108 |
+| last720d | 2025-01-12 | 26 | 182 | 7 | 48 | 26 | 211 |
 
 ## Release assets
 
@@ -98,4 +98,4 @@ Install metadata for kubeshark lives in the [x-cmd/install](https://github.com/x
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/270101.yml` · 2027-01-01T07:29:41Z._
+_Snapshot: `data/card/270102.yml` · 2027-01-02T06:57:29Z._
